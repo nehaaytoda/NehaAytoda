@@ -4,7 +4,7 @@
 
 Turning data into meaningful business insights
 
-## 📊 About Me
+## About Me
 
 I am an aspiring **Data Analyst** with hands-on experience in **Python, SQL, and Tableau**, focused on transforming raw data into actionable insights. I enjoy working with real-world datasets to clean, analyze, and visualize information that supports better decision-making.
 
@@ -30,7 +30,7 @@ My projects include **data warehousing, business analytics, HR dashboards, and j
 
 ## 📁 Featured Projects
 
-### 📌 **Data Warehouse & Analytics (SQL)**
+### 📊 **Data Warehouse & Analytics (SQL)**
 
 **Built a modern data warehouse to enable business reporting and analytics**
 
@@ -41,7 +41,7 @@ My projects include **data warehousing, business analytics, HR dashboards, and j
 * Created fact and dimension tables for analytics
 * Wrote SQL queries for reporting
 
-### 📌 **Business Data Analysis using SQL**
+### 🧮 **Business Data Analysis using SQL**
 
 **SQL-based analysis of business data**
 
@@ -52,7 +52,7 @@ My projects include **data warehousing, business analytics, HR dashboards, and j
 * Answered real business questions using SQL
 
 
-### 📌 **Human Resource Analytics (Tableau)**
+### 👥 **Human Resource Analytics (Tableau)**
 
 **Interactive dashboards to analyze employee data**
 
@@ -63,9 +63,7 @@ My projects include **data warehousing, business analytics, HR dashboards, and j
 * Created filterable views for HR analysis
 
 
-
-
-### 📌 **Job Market Analysis (Python)**
+### 💼 **Job Market Analysis (Python)**
 
 **Explored job data to find trends in demand and skills**
 
