@@ -78,9 +78,9 @@ My projects include **data warehousing, business analytics, HR dashboards, and j
 
 I am actively seeking opportunities as a:
 
-* **Data Analyst**
-* **Business Analyst**
-* **BI / Reporting Analyst**
+* **Data / BI Analyst**
+* **Marketing Analyst**
+
 
 where I can use my skills in **Python, SQL, and Tableau** to support data-driven decisions.
 
